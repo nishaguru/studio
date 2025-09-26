@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Distracted Boyfriend meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1585577517704-f3d6f8023665?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaXN0cmFjdGVkJTIwYm95ZnJpZW5kfGVufDB8fHx8MTc1ODg3ODE0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "distracted boyfriend"
+    },
+    {
+      "id": "2",
+      "description": "Drake Hotline Bling meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1579989650614-bdcc7390900a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkcmFrZSUyMGhvdGxpbmV8ZW58MHx8fHwxNzU4ODc4MTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drake hotline"
+    },
+    {
+      "id": "3",
+      "description": "Woman yelling at a cat meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1664543415080-4a92202830de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMGNhdHxlbnwwfHx8fDE3NTg4NzgxNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman cat"
+    },
+    {
+      "id": "4",
+      "description": "Two buttons meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1715783068665-c147a9c01e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0d28lMjBidXR0b25zfGVufDB8fHx8MTc1ODg3ODE0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "two buttons"
+    },
+    {
+      "id": "5",
+      "description": "Expanding brain meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1629552049362-9ce66fe7840d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxleHBhbmRpbmclMjBicmFpbnxlbnwwfHx8fDE3NTg4NzgxNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "expanding brain"
+    },
+    {
+      "id": "6",
+      "description": "Change My Mind meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1671622237814-13a70e9ba700?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hhbmdlJTIwbWluZHxlbnwwfHx8fDE3NTg4NzgxNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "change mind"
+    },
+    {
+      "id": "7",
+      "description": "Is this a pigeon? meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1730819189070-dbf4819b8c49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpcyUyMHRoaXMlMjBwaWdlb258ZW58MHx8fHwxNzU4ODc4MTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "is this pigeon"
+    },
+    {
+      "id": "8",
+      "description": "Sad Pablo Escobar meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1719237555344-edb77093ead4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYWQlMjBwYWJsb3xlbnwwfHx8fDE3NTg4NzgxNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sad pablo"
+    }
+  ]
 }

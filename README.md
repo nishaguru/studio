@@ -1,5 +1,5 @@
-# Firebase Studio
+# MemeForge AI
 
-This is a NextJS starter in Firebase Studio.
+This is a Next.js app that allows users to generate memes using AI.
 
-To get started, take a look at src/app/page.tsx.
+Users can input text, select an image template or upload their own, and let the AI create hilarious memes. They can then save or share their creations.
