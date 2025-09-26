@@ -13,6 +13,7 @@ import { cn } from '@/lib/utils';
 import { Download, LoaderCircle, Share2, Upload, WandSparkles } from 'lucide-react';
 import Image from 'next/image';
 import { useRef, useState, type ChangeEvent, useEffect } from 'react';
+import { convertImageUrlToDataUrl } from './actions';
 
 function Header() {
   return (
@@ -39,27 +40,6 @@ export default function Home() {
   const memePreviewRef = useRef<HTMLDivElement>(null);
 
   const imageSrc = uploadedImage || selectedTemplate?.imageUrl || '';
-
-  const imageUrlToDataUrl = async (url: string): Promise<string> => {
-    try {
-      const response = await fetch(url);
-      const blob = await response.blob();
-      return new Promise((resolve, reject) => {
-        const reader = new FileReader();
-        reader.onloadend = () => resolve(reader.result as string);
-        reader.onerror = reject;
-        reader.readAsDataURL(blob);
-      });
-    } catch (error) {
-      console.error("Error converting image URL to data URL:", error);
-      toast({
-        variant: "destructive",
-        title: "Image Error",
-        description: "Could not load the selected image. Please try another one.",
-      });
-      return '';
-    }
-  };
 
   const handleImageUpload = (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
@@ -88,9 +68,16 @@ export default function Home() {
     setFinalCaption('');
 
     try {
-      const imageAsDataUrl = await imageUrlToDataUrl(imageSrc);
+      let imageAsDataUrl: string;
+
+      if (uploadedImage) {
+        imageAsDataUrl = uploadedImage;
+      } else {
+        imageAsDataUrl = await convertImageUrlToDataUrl(imageSrc);
+      }
+
       if (!imageAsDataUrl) {
-        throw new Error("Failed to convert image to data URL.");
+        throw new Error("Failed to get image data.");
       }
 
       const result = await generateHumorousCaption({
